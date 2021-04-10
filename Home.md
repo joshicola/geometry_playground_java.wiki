@@ -1,14 +1,14 @@
 Welcome to the geometry_playground_java wiki!
 
 
-[Euclidean Geometry](Euclidean/Euclidean.md):
+[Euclidean Geometry](Euclidean):
 
-[Spherical Geometry](Spherical/Spherical.md):
+[Spherical Geometry](Spherical):
 
-[Hyperbolic Geometry](Hyperbolic/Hyperbolic.md):
+[Hyperbolic Geometry](Hyperbolic):
 
-[Toroidal Geometry](Toroidal/Toroidal.md):
+[Toroidal Geometry](Toroidal):
 
-[Conical Geometry](Conical/Conical.md):
+[Conical Geometry](Conical):
 
-[Manhattan Geometry](Manhattan/Manhattan.md):
+[Manhattan Geometry](Manhattan):
