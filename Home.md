@@ -9,7 +9,7 @@ Geometry Playground gives a canvas to experiment with the implications of postul
 4. All Right Angles are congruent.
 5. Given any straight line and a point not on it, there exists one and only one straight line that passes through that point and is parallel (**q**) to the first line.
 
-[Spherical Geometry](Spherical): In this geometry, any pair of non-antipodal points can be connected with a unique line segment; this is not the case for antipodal points (Euclid's Postulate 1). Straight lines can still be extended indefinitely (Postulate 2).  However, this does not mean that they are infinitely long, as Euclid probably intended: they eventually wrap back atop themselves.  In addition, there are no such things as parallel lines in spherical geometry (Postulate 5).
+[Spherical Geometry](Spherical): In this geometry, any pair of non-antipodal points can be connected with a unique line segment; this is not the case for antipodal points like the N and S poles (Euclid's Postulate 1). Straight lines can still be extended indefinitely (Postulate 2).  However, this does not mean that they are infinitely long, as Euclid probably intended: they eventually wrap back atop themselves.  In addition, there are no such things as parallel lines in spherical geometry (Postulate 5).
 
 [Projective Geometry](Projective): Except that there are no antipodal points in projective geometry, this is similar to spherical geometry.  Projective geometry also breaks the "Plane Separation Postulate," an unstated postulate of Euclid's.  (He was probably unaware that he was assuming this.)
 
