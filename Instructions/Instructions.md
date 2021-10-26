@@ -14,7 +14,7 @@ All of the commands are integrated into the menus.  Most of the commands have ho
 
 ### Menus
 #### **File**
-![Image of File Menu](./images/file_menu.png)
+![Image of File Menu](./Instructions/images/file_menu.png)
 * New (Ctrl-N)
 * Open (Ctrl-O)
 * Save 
@@ -24,7 +24,7 @@ All of the commands are integrated into the menus.  Most of the commands have ho
 * Quit (Ctrl-Q)
 
 #### **Construct**
-![Image of construct Menu](./images/construct.png)
+![Image of construct Menu](./Instructions/images/construct.png)
 * Points (.)
     * Midpoints (m)
     * Intersections (i)
@@ -38,7 +38,7 @@ All of the commands are integrated into the menus.  Most of the commands have ho
 * Circles (c)
 
 #### **Measure**
-![Image of Measure Menu](./images/measure.png)
+![Image of Measure Menu](./Instructions/images/measure.png)
 * Distance (d)
 * Angle (a)
 * Circumference (Shift-C)
@@ -53,7 +53,7 @@ All of the commands are integrated into the menus.  Most of the commands have ho
 * Digits (2-8) - the number of significant digits (default 3)
 
 #### **Manipulate**
-![Image of Manipulate Menu](./images/manipulate.png)
+![Image of Manipulate Menu](./Instructions/images/manipulate.png)
 * Transform (t)
 * Fix an Object (f)
 * Track Point (?)
@@ -63,7 +63,7 @@ All of the commands are integrated into the menus.  Most of the commands have ho
 * Invert ($)
 
 #### **Display**
-![Image of Display Menu](./images/display.png)
+![Image of Display Menu](./Instructions/images/display.png)
 * Label (Shift-L)
 * Comment (")
 * Hide (h)
@@ -86,14 +86,14 @@ All of the commands are integrated into the menus.  Most of the commands have ho
     * Down (<)
 
 #### **Language**
-![Image of Language Menu](./images/language.png)
+![Image of Language Menu](./Instructions/images/language.png)
 
 This menu lists all of the language translations available and puts the selected language at the top. Defaults to English.
 
 For translation information please see [below](#languages)
 
 #### **Help**
-![Image of Help Menu](./images/help.png)
+![Image of Help Menu](./Instructions/images/help.png)
 * About - Takes you to this page.
 
 
