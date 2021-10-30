@@ -13,11 +13,12 @@ Instructions for the installation and use of Geometry Playground.
 
 
 ## [Euclidean Geometry](https://github.com/joshicola/geometry_playground_java/wiki/Euclidean): 
-This is the geometry of Euclid, and the postulates are those of Euclid:
+This is the geometry of Euclid, and the postulates are those of Euclid.
 
 
-## [Spherical Geometry](https://github.com/joshicola/geometry_playground_java/wiki/Spherical): 
-In this geometry, any pair of non-antipodal points can be connected with a unique line segment; this is not the case for antipodal points like the N and S poles (Euclid's Postulate 1). Straight lines can still be extended indefinitely (Postulate 2).  However, this does not mean that they are infinitely long, as Euclid probably intended: they eventually wrap back atop themselves.  In addition, there are no such things as parallel lines in spherical geometry (Postulate 5).
+## [Spherical Geometry](https://github.com/joshicola/geometry_playground_java/wiki/Spherical):
+Fundamentally, changing Postulate 5 to eliminate the existence of parallel lines. Other implications are explained.
+
 
 ## [Projective Geometry](https://github.com/joshicola/geometry_playground_java/wiki/Projective): 
 Except that there are no antipodal points in projective geometry, this is similar to spherical geometry.  Projective geometry also breaks the "Plane Separation Postulate," an unstated postulate of Euclid's.  (He was probably unaware that he was assuming this.)
