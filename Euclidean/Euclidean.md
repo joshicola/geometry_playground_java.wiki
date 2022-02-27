@@ -11,8 +11,6 @@ This construction is a demonstration of one of the two standard stereographic pr
 ### [rightTriangle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/rightTriangle.euc)
 This construction is a moveable right triangle.  It is used for student experimentation with the hyperbolic Pythagorean Theorem.  The constant pi is included for use in that exploration.
 
-### [sohCahToa](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/sohCahToa.euc)
-
 ### [circumCircle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/circumCircle.euc)
 The foundation of this construction is a moveable triangle, from which is constructed the circumcircle.
 
@@ -45,6 +43,6 @@ This construction is a circle with a triangle constructed with vertices on it, s
 
 ### [latticePts](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/latticePts.euc)
 
-
+### [sohCahToa](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/sohCahToa.euc)
 
 
