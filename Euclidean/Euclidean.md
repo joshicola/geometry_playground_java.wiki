@@ -1,6 +1,5 @@
 Euclidean Geometry
 
-
 ## Constructions Included:
 
 ### [stereo0](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/stereo0.euc)
@@ -10,7 +9,7 @@ This construction is a demonstration of one of the two standard stereographic pr
 This construction is a demonstration of one of the two standard stereographic projections.
 
 ### [rightTriangle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/rightTriangle.euc)
-This construction begins with a right triangle for which, no matter how the points are moved they remain in a right triangle.  It was used for students to explore the Pythagorean Theorem with various constructions.  The constant pi is included for students to use in one of those explorations.
+This construction is a moveable right triangle.  It is used for student experimentation with the hyperbolic Pythagorean Theorem.  The constant pi is included for use in that exploration.
 
 ### [sohCahToa](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/sohCahToa.euc)
 
