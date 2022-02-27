@@ -2,42 +2,41 @@ In this geometry, any pair of non-antipodal points can be connected with a uniqu
 
 ## Constructions Included:
 
-### [06-hedron](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/06-hedron.sph):
-
-
 ### [04-hedron](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/04-hedron.sph):
+A spherical tetrahedron; the 4 points are connected to tile the sphere with 4 regular 3-gons.
 
-
-### [inCircle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/inCircle.sph):
-
-
-### [inExCircles](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/inExCircles.sph):
-
-
-### [circumCircle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/circumCircle.sph):
-
-
-### [12-hedron](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/12-hedron.sph):
-
-
-### [earth](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/earth.sph):
-
+### [06-hedron](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/06-hedron.sph):
+A spherical cube; the 8 points are connected to tile the sphere with 6 regular 4-gons.
 
 ### [08-hedron](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/08-hedron.sph):
+A spherical octahedron.
 
+### [12-hedron](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/12-hedron.sph):
+A spherical dodecahedron.
 
-### [quadMPquad](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/quadMPquad.sph):
+### [20-hedron](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/20-hedron.sph):
+A spherical icosahedron.
 
+### [inCircle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/inCircle.sph):
+The foundation is a moveable triangle from which is constructed the incircle.
+
+### [inExCircles](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/inExCircles.sph):
+The foundation is a moveable triangle from which is constructed the incircle and three excircles.
+
+### [circumCircle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/circumCircle.sph):
+The foundation is a moveable triangle from which is constructed the circumcircle.
+
+### [earth](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/earth.sph):
+A rough outline of the main continents on Earth.  It is especially interesting to view, and move about, in the Mercator projection.
+
+### [diameterTriangle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/diameterTriangle.sph):
+A circle with three points on it; those points form vertices of a triangle for which one of the sides is a diameter.
+
+### [rightTriangle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/rightTriangle.sph):
+A moveable right triangle from which the spherical Pythagorean Theorem can be investigated.  The constant pi is also included for calculations.
 
 ### [PolTriTheorem](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/PolTriTheorem.sph):
 
-
-### [20-hedron](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/20-hedron.sph):
-
-
-### [diameterTriangle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/diameterTriangle.sph):
-
-
-### [rightTriangle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/rightTriangle.sph):
+### [quadMPquad](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/quadMPquad.sph):
 
 
