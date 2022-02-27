@@ -4,7 +4,7 @@ Euclidean Geometry
 ## Constructions Included:
 
 ### [circumCircle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/circumCircle.euc)
-
+This is a circumscribed circle.
 
 ### [stereo0](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/stereo0.euc)
 
