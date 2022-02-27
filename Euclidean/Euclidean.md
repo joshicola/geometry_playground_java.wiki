@@ -3,9 +3,6 @@ Euclidean Geometry
 
 ## Constructions Included:
 
-### [circumCircle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/circumCircle.euc)
-This is a circumscribed circle.
-
 ### [stereo0](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/stereo0.euc)
 This construction is a demonstration of one of the two standard stereographic projections.
 
@@ -16,6 +13,9 @@ This construction is a demonstration of one of the two standard stereographic pr
 This construction begins with a right triangle for which, no matter how the points are moved they remain in a right triangle.  It was used for students to explore the Pythagorean Theorem with various constructions.  The constant pi is included for students to use in one of those explorations.
 
 ### [sohCahToa](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/sohCahToa.euc)
+
+### [circumCircle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/circumCircle.euc)
+The foundation of this construction is a moveable triangle, from which is constructed the circumcircle.
 
 ### [inCircle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/inCircle.euc)
 The foundation of this construction is a moveable triangle, from which is constructed the incircle.
