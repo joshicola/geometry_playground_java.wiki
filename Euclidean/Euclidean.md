@@ -43,7 +43,7 @@ This is a circumscribed circle.
 
 
 ### [rightTriangle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/rightTriangle.euc)
-
+This construction begins with a right triangle for which, no matter how the points are moved they remain in a right triangle.  It was used for students to explore the Pythagorean Theorem with various constructions.  The constant pi is included for students to use in one of those explorations.
 
 ### [9PtCircle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Euclidean/9PtCircle.euc)
 
