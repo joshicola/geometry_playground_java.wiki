@@ -1,5 +1,7 @@
 # Euclidean Geometry
+
 ![Image of Measure Menu](./Euclidean/images/Euclidean_Construction.png)
+
 The Pure Euclidean Postulates are:
 
 1. Any two points (**.**) can be connected with a straight line segment (**s**).
