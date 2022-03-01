@@ -1,6 +1,6 @@
 # Projective Geometry
 
-![Image of Projective Construction](./Spherical/images/Projective_Construction.png)
+![Image of Projective Construction](./Projective/images/Projective_Construction.png)
 
 The Projective Postulates are:
 
