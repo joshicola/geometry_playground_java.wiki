@@ -1,6 +1,6 @@
 # Hyperbolic Geometry
 
-![Image of Hyperbolic Construction](./Spherical/images/Hyperbolic_Construction.png)
+![Image of Hyperbolic Construction](./Hyperbolic/images/Hyperbolic_Construction.png)
 
 The Hyperbolic Postulates are:
 

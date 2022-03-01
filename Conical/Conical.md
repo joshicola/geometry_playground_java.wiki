@@ -1,6 +1,6 @@
 # Conical Geometry
 
-![Image of Conical Construction](./Spherical/images/Conical_Construction.png)
+![Image of Conical Construction](./Conical/images/Conical_Construction.png)
 
 This is the orbifold of a standard cone. The following tools are disabled:
 

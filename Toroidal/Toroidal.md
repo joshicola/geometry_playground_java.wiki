@@ -1,6 +1,6 @@
 # Toroidal Geometry
 
-![Image of Toroidal Construction](./Spherical/images/Toroidal_Construction.png)
+![Image of Toroidal Construction](./Toroidal/images/Toroidal_Construction.png)
 
 This is the geometry of the surface of a doughnut, or equivalently, the real plane modulo the integer lattice (as Lie groups).  The following tools are disabled:
 
