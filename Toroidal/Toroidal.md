@@ -1,4 +1,18 @@
+# Toroidal Geometry
+
+![Image of Toroidal Construction](./Spherical/images/Toroidal_Construction.png)
+
+This is the geometry of the surface of a doughnut, or equivalently, the real plane modulo the integer lattice (as Lie groups).  The following tools are disabled:
+
+- **intersections**: Infinite intersections would be possible
+- **reflect**:
+- **rotate**: 
+- **invert**:
+- **scale**:
+
 ## Constructions Included:
+
+## Unannotated Constructions:
 
 ### [T(0,1)](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Toroidal/T(0,1).tor)
 

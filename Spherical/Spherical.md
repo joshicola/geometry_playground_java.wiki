@@ -1,4 +1,17 @@
-In this geometry, any pair of non-antipodal points can be connected with a unique line segment; this is not the case for antipodal points like the N and S poles (Euclid's Postulate 1). Straight lines can still be extended indefinitely (Postulate 2).  However, this does not mean that they are infinitely long, as Euclid probably intended: they eventually wrap back atop themselves.  In addition, there are no such things as parallel lines in spherical geometry (Postulate 5).
+# Spherical Geometry
+
+![Image of Spherical Construction](./Spherical/images/Spherical_Construction.png)
+
+The Spherical Postulates are:
+
+1. Any two points (**.**) can be connected with a line segment (**s**).
+    - Non-antipodal points are connected with a unique line
+    - Antipodal points (e.g. N and S poles) can have infinite lines
+2. Any straight line segment can be extended indefinitely in a straight line (**l**).
+    - These lines are not indefinitely long. Their length is constrained by the maximum circumference of the sphere. 
+3. Given any straight line segment, a circle can be drawn having the segment as the radius and one point as the center (**c**).
+4. All Right Angles are congruent.
+5. Given any straight line and a point not on it, there exists no straight line that passes through that point and is parallel (**q**) to the first line.
 
 ## Constructions Included:
 
@@ -34,6 +47,8 @@ A circle with three points on it; those points form vertices of a triangle for w
 
 ### [rightTriangle](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/rightTriangle.sph):
 A moveable right triangle from which the spherical Pythagorean Theorem can be investigated.  The constant pi is also included for calculations.
+
+## Unannotated Constructions:
 
 ### [PolTriTheorem](https://github.com/joshicola/geometry_playground_java/tree/main/Constructions/Spherical/PolTriTheorem.sph):
 
