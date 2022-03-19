@@ -1,7 +1,7 @@
 # Instructions for the installation and use of Geometry Playground
 
 ## Installation and Launch
-To run Geometry Playground you will need [Java 1.50](https://www.oracle.com/java/technologies/javase-downloads.html) or greater installed on your computer.
+To run Geometry Playground you will need [Java 1.80](https://www.oracle.com/java/technologies/javase-downloads.html) or greater installed on your computer.
 
 To download Geometry Playground follow this link to the [`Playground.jar`](https://github.com/joshicola/geometry_playground_java/releases/latest/download/Playground.jar) file.
 
@@ -20,6 +20,10 @@ If the `Playground.jar` file is set to "executable" and associated with a Java R
 
 
 Alternatively, running the following command from a terminal prompt will do the same: `java -jar Playground.jar`.
+
+### Launch in [Replit](replit.com)
+[Geometry Playground](https://replit.com/@JoshuaJacobs9/geometryplaygroundjava?v=1) is hosted on an online serving environment with limited capacity. It should be sufficient to demonstrate the principles without installation.
+
 
 ## Instructions for Use
 All of the commands are integrated into the menus.  Most of the commands have hot-keys associated with them.
