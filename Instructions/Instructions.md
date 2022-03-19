@@ -5,7 +5,19 @@ To run Geometry Playground you will need [Java 1.50](https://www.oracle.com/java
 
 To download Geometry Playground follow this link to the [`Playground.jar`](https://github.com/joshicola/geometry_playground_java/releases/latest/download/Playground.jar) file.
 
-If the `Playground.jar` file is set to "executable" and associated with a Java Runtime Executable (see instructions for [win](https://www.wikihow.com/Run-a-.Jar-Java-File#On-Windows), [mac](https://www.wikihow.com/Run-a-.Jar-Java-File#On-Mac), [linux](https://askubuntu.com/questions/270172/how-can-i-make-a-jar-file-executable)) you may launch directly from the `Playground.jar` (e.g. "double-click"). 
+If the `Playground.jar` file is set to "executable" and associated with a Java Runtime Executable you may launch directly from the `Playground.jar` (e.g. "double-click").
+
+### Operating System Specifics
+* [Windows](https://www.wikihow.com/Run-a-.Jar-Java-File#On-Windows)
+* [Mac](https://www.wikihow.com/Run-a-.Jar-Java-File#On-Mac)
+  * Another helpful tip will be to 
+    * "right click" on the `Playground.jar` file
+    * Choose "Open With > JavaLauncher.app"
+    * Verify that you want to open `Playground.jar`
+      * May need administrative permissions
+    * Once the above steps are complete, double-clicking will be sufficient.
+* [Linux](https://askubuntu.com/questions/270172/how-can-i-make-a-jar-file-executable)
+
 
 Alternatively, running the following command from a terminal prompt will do the same: `java -jar Playground.jar`.
 
