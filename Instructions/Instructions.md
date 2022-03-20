@@ -21,7 +21,7 @@ If the `Playground.jar` file is set to "executable" and associated with a Java R
 
 Alternatively, running the following command from a terminal prompt will do the same: `java -jar Playground.jar`.
 
-### Launch in [Replit](replit.com)
+### Launch in [Replit](https://replit.com)
 [Geometry Playground](https://replit.com/@JoshuaJacobs9/geometryplaygroundjava?v=1) is hosted on an online serving environment with limited capacity. It should be sufficient to demonstrate the principles without installation.
 
 
